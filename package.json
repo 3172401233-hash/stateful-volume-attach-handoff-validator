@@ -1,0 +1,14 @@
+{
+  "name": "stateful-volume-attach-handoff-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic simulator validating single-writer volume attach handoff with fencing, lease epochs and bounded memory",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/run-demo.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
